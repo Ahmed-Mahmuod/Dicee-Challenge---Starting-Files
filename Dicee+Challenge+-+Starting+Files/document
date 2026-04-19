@@ -1,0 +1,11 @@
+
+The website shows two dice. When you press a button,
+the page refreshes, and the numbers on the dice change randomly. 
+Each time the page reloads, new dice values are generated. Based on the result, 
+the website displays who wins: Player 1, Player 2, or a draw if both dice show the same number.
+The button basically triggers a page refresh, which updates the dice and the result
+
+
+
+
+
